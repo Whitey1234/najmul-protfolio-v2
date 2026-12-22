@@ -11,7 +11,7 @@ export const profile = {
     'From the database schema to the last button state, I take products from idea to launch and keep them fast once real users arrive.',
 
   // Put your resume at public/resume.pdf (same file name) and both buttons work.
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Najmul Hassan siyam full stack developer  cv.pdf',
 
   // TODO: paste your YouTube video ID (the part after watch?v=) or a full Google Drive /preview link.
   videoResume: {
@@ -27,27 +27,30 @@ export const profile = {
   socials: [
     { label: 'GitHub', href: 'https://github.com/Whitey1234' },
     // TODO: replace with your LinkedIn profile URL
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
+    { label: 'LinkedIn', href: 'www.linkedin.com/in/najmul-hassan-siyam' },
     { label: 'Facebook', href: 'https://www.facebook.com/najmul.hassan.571047' },
     { label: 'X', href: 'https://x.com/NajmulHassn_' },
   ],
 
-  // About me. TODO: rewrite in your own words; the hobbies below are placeholders.
+  // About me.
   journey: [
-    'I wrote my first HTML page in my first year of Computer Science at University of Global Village. It was a plain page with a table and a background colour, and I was hooked on the idea that something I typed could be opened by anyone.',
-    'JavaScript and React came next, then Node.js and MongoDB once I wanted my apps to remember things. My early projects were assignments: a tutor booking site, a recipe book, a payments dashboard. Each one taught me something the last one got wrong.',
-    'Today I work across the stack with Next.js, Node.js, MongoDB and Socket.IO. I have built a multi-vendor marketplace with Pathao and RedX delivery, a social network with live chat, and an OCR tool that reads passports.',
-    'I also work outside JavaScript: Python with FastAPI and PHP for APIs, .NET, PostgreSQL and Supabase for data, Flutter for mobile apps, Electron for desktop apps, and Docker to ship them the same way everywhere.',
+    'I became curious about how websites work when I was 16, so I started exploring HTML, CSS and JavaScript. Seeing a page take shape from code made me want to keep learning.',
+    'When I entered university, I continued learning web development and began building practical projects. Over time, I moved beyond frontend work and explored backend technologies, databases, APIs and application architecture.',
+    'After completing my BSc in Computer Science and Engineering, I kept building on those skills and gradually grew into a Full Stack Developer.',
+    'Today, I enjoy working across the stack: building complete web applications, designing APIs, working with databases and solving real-world technical problems. I am curious, self-motivated and always looking for ways to learn and improve.',
   ],
   enjoys: [
-    'Turning a messy requirement into a clear data model before writing any UI',
-    'Real-time features: chat, notifications, live order status',
-    'Products for Bangladeshi users, with local couriers, payments and Bangla content',
+    'Building complete Full Stack applications',
+    'Designing and developing REST APIs',
+    'Database design and backend architecture',
+    'Developing real-time features',
+    'Solving complex technical problems',
+    'Exploring new technologies and improving existing applications',
   ],
   hobbies: [
-    { name: 'Cricket', note: 'Weekend tape-ball matches with friends' },
-    { name: 'Travel', note: 'Short trips outside Dhaka whenever I get the chance' },
-    { name: 'Reading', note: 'Tech blogs, and history books when I need a break from screens' },
+    { name: 'Technology Research', note: 'Exploring new technologies, developer tools and emerging innovations' },
+    { name: 'Cricket', note: 'I enjoy playing cricket in my free time' },
+    { name: 'Travelling', note: 'Exploring new places and experiencing different environments' },
   ],
 
   education: [
@@ -56,8 +59,8 @@ export const profile = {
       degree: 'B.Sc. in Computer Science and Engineering',
       school: 'University of Global Village',
       details: [
-        'CGPA 3.80 out of 4.00, Dean’s List',
-        'Winner, University Hackathon 2023',
+        'CGPA 3.30 out of 4.00, Dean’s List',
+        'Winner, University programming contest 2023',
         'Lead developer of the student portal project',
       ],
     },

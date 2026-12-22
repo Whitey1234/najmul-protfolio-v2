@@ -27,10 +27,11 @@ export default function BlogPost() {
         </Link>
         <header className="detail__head">
           <p className="post-card__meta">
-            <time dateTime={post.date}>{formatDate(post.date)}</time>, {post.readMinutes} min read
+            {post.category} · <time dateTime={post.date}>{formatDate(post.date)}</time>, {post.readMinutes} min read
           </p>
           <h1>{post.title}</h1>
         </header>
+        {post.image && <img className="blog-post__image" src={post.image} alt={post.imageAlt} />}
         <div className="prose prose--article">
           {post.body.map((p, i) => (
             <p key={i}>{p}</p>

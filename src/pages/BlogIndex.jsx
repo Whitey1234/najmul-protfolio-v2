@@ -30,7 +30,7 @@ export default function BlogIndex() {
           {sorted.map((p) => (
             <li key={p.slug} className="blog-list__item">
               <p className="post-card__meta">
-                <time dateTime={p.date}>{formatDate(p.date)}</time>, {p.readMinutes} min read
+                {p.category} · <time dateTime={p.date}>{formatDate(p.date)}</time>, {p.readMinutes} min read
               </p>
               <h2>
                 <Link to={`/blog/${p.slug}`}>{p.title}</Link>

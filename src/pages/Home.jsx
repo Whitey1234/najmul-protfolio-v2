@@ -303,6 +303,7 @@ function Experience() {
                 <p className="timeline__when">{x.period}</p>
                 <h3>{x.role}</h3>
                 <p className="timeline__where">{x.org}</p>
+                {x.overview && <p>{x.overview}</p>}
                 <ul>
                   {x.points.map((pt) => (
                     <li key={pt}>{pt}</li>
@@ -314,6 +315,11 @@ function Experience() {
                       <li key={s}>{s}</li>
                     ))}
                   </ul>
+                )}
+                {x.project && (
+                  <p className="exp-project">
+                    Associated project: <a href={x.project.href} target="_blank" rel="noreferrer">{x.project.name}</a>
+                  </p>
                 )}
               </li>
             ))}

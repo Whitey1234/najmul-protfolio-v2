@@ -34,10 +34,9 @@ export const profile = {
 
   // About me.
   journey: [
-    'I became curious about how websites work when I was 16, so I started exploring HTML, CSS and JavaScript. Seeing a page take shape from code made me want to keep learning.',
-    'When I entered university, I continued learning web development and began building practical projects. Over time, I moved beyond frontend work and explored backend technologies, databases, APIs and application architecture.',
-    'After completing my BSc in Computer Science and Engineering, I kept building on those skills and gradually grew into a Full Stack Developer.',
-    'Today, I enjoy working across the stack: building complete web applications, designing APIs, working with databases and solving real-world technical problems. I am curious, self-motivated and always looking for ways to learn and improve.',
+    'I did not start coding with a career plan. Around age 16, I became curious about how websites worked and how people built things others could open in a browser. That curiosity led me to HTML, CSS and JavaScript. Learning the basics was one thing; getting them to work in a project was another. I spent time tracing small bugs and figuring out why the result differed from what I expected. Those challenges made me more curious, not less.',
+    'During my Computer Science and Engineering studies, I kept learning and building projects. I became interested in the parts behind the interface too, including backend development, databases, APIs, authentication and application logic. Projects such as Bazarica and SocialBD gave me practical opportunities to bring different parts of an application together and work through problems as they came up.',
+    'I completed my BSc in Computer Science and Engineering in 2026 and continue to focus on Full Stack Development. I enjoy taking an idea, breaking it into smaller problems and patiently working towards a solution. I am still learning, but the curiosity that got me started at 16 is still part of how I approach development. If you would like to talk about my work or a potential opportunity, please get in touch through the Contact section.',
   ],
   enjoys: [
     'Building complete Full Stack applications',
@@ -59,7 +58,7 @@ export const profile = {
       degree: 'B.Sc. in Computer Science and Engineering',
       school: 'University of Global Village',
       details: [
-        'CGPA 3.30 out of 4.00, Dean’s List',
+        // 'CGPA 3.30 out of 4.00, Dean’s List',
         'Winner, University programming contest 2023',
         'Lead developer of the student portal project',
       ],
@@ -75,8 +74,22 @@ export const profile = {
     { value: 40, suffix: '+', label: 'GitHub contributions' },
   ],
 
-  // Jobs and freelance work, newest first. TODO: replace with your real work history.
+  // Jobs and freelance work, newest first.
   experience: [
+    {
+      period: '1+ Years',
+      role: 'Full Stack Developer',
+      org: 'Digital Fighter',
+      overview: 'Developed Bazarica, a multi-vendor e-commerce platform with dedicated Admin, Vendor and User dashboards.',
+      points: [
+        'Implemented JWT-based authentication and role-based authorization for Admin, Vendor and User roles.',
+        'Built RESTful APIs with Node.js, Express.js and MongoDB.',
+        'Integrated Pathao and RedX courier APIs into the checkout and delivery workflow.',
+        'Developed inventory, order and vendor management modules with sales analytics.',
+      ],
+      stack: ['Next.js', 'React.js', 'Redux Toolkit', 'Tailwind CSS', 'shadcn/ui', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Firebase', 'Cloudinary', 'Pathao API', 'RedX API'],
+      project: { name: 'Bazarica – Multi-Vendor E-commerce Platform', href: 'https://bazarica.vercel.app/' },
+    },
     {
       period: '2025 to present',
       role: 'Freelance Full Stack Developer',

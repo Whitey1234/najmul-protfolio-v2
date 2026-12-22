@@ -117,7 +117,7 @@ function Hero() {
       <div className="wrap">
         <ul className="hero__strip" aria-label="Recent projects">
           {strip.map((p, i) => (
-            <li key={p.slug} style={{ '--i': i }}>
+            <li key={p.slug} className={p.slug === 'nhs-erp' ? 'hero__strip-item--nhs' : undefined} style={{ '--i': i }}>
               <Link to={`/projects/${p.slug}`}>
                 <img src={p.image} alt="" loading="eager" />
                 <span>{p.name}</span>
@@ -338,7 +338,7 @@ function Projects() {
         <h2 id="projects-title" className="section__title">Projects</h2>
         <ul className="cards">
           {projects.map((p) => (
-            <li key={p.slug} className="card reveal">
+            <li key={p.slug} className={`card reveal${p.slug === 'nhs-erp' ? ' card--nhs-erp' : ''}`}>
               <div className="card__media">
                 <img src={p.image} alt={`${p.name} screenshot`} loading="lazy" />
               </div>

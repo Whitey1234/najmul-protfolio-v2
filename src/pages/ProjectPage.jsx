@@ -63,6 +63,20 @@ export default function ProjectPage() {
           </ul>
         </section>
 
+        {project.gallery && (
+          <section aria-labelledby="d-gallery">
+            <h2 id="d-gallery">Application screenshots</h2>
+            <div className="project-gallery">
+              {project.gallery.map((image) => (
+                <figure key={image.src}>
+                  <img src={image.src} alt={image.alt} loading="lazy" />
+                  <figcaption>{image.alt}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         {project.demo && (
           <section aria-labelledby="d-demo">
             <h2 id="d-demo">Demo logins</h2>

@@ -10,6 +10,31 @@ import payNeeds from '../assets/img/pay-needs.jpg';
 // the page then says the repository is private instead of showing a broken button.
 export const projects = [
   {
+    slug: 'nhs-erp',
+    name: 'NHS ERP',
+    image: '/images/projects/nhs-erp/dashboard.jpeg',
+    summary: 'Flutter and Supabase business management app for products, inventory, POS, sales and role-based user management.',
+    description: 'NHS ERP is a mobile-first business management application developed with Flutter and Supabase. It brings product management, inventory tracking, point-of-sale operations, sales monitoring and user management into one application. The shared Flutter codebase targets Android and web, while Supabase provides authentication, PostgreSQL data, storage and realtime capabilities.',
+    stack: ['Flutter', 'Dart', 'Supabase', 'Supabase Authentication', 'PostgreSQL', 'Supabase Storage', 'Supabase Realtime', 'Provider', 'Material 3', 'PDF', 'Printing', 'Image Picker', 'Intl'],
+    live: 'https://github.com/Whitey1234/nhs-erp-app',
+    githubClient: 'https://github.com/Whitey1234/nhs-erp-app',
+    gallery: [
+      { src: '/images/projects/nhs-erp/dashboard.jpeg', alt: 'NHS ERP admin dashboard showing product, stock and sales summaries' },
+      { src: '/images/projects/nhs-erp/users.jpeg', alt: 'NHS ERP user management screen with role controls' },
+      { src: '/images/projects/nhs-erp/users-overview.jpeg', alt: 'NHS ERP user list and role management' },
+      { src: '/images/projects/nhs-erp/navigation.jpeg', alt: 'NHS ERP mobile navigation menu' },
+      { src: '/images/projects/nhs-erp/login.jpeg', alt: 'NHS ERP login screen' },
+      { src: '/images/projects/nhs-erp/invoice.jpeg', alt: 'NHS ERP invoice detail with print and PDF actions' },
+    ],
+    challenges: [
+      'Building a mobile-first interface for connected product, inventory, POS, sales and user-management workflows.',
+      'Integrating the Flutter application with Supabase authentication, PostgreSQL, storage and realtime services.',
+      'Supporting Admin and Staff permissions with database-level role controls.',
+      'Handling stock movements, POS calculations and invoice generation as related business operations.',
+    ],
+    future: ['Continue improving the mobile and web experience', 'Refine reporting and business workflows as requirements grow'],
+  },
+  {
     slug: 'bazarica',
     name: 'Bazarica',
     image: bazarica,

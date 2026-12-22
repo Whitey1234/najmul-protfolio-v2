@@ -16,7 +16,7 @@ export const profile = {
   // TODO: paste your YouTube video ID (the part after watch?v=) or a full Google Drive /preview link.
   videoResume: {
     youtubeId: '',
-    driveUrl: '',
+    driveUrl: 'https://drive.google.com/file/d/1NQbGj-jWmJeLRVXZEapp1po5tAM09JVY/preview',
   },
 
   email: 'najmulsiyam20@gmail.com',
@@ -34,9 +34,9 @@ export const profile = {
 
   // About me.
   journey: [
-    'I did not start coding with a career plan. Around age 16, I became curious about how websites worked and how people built things others could open in a browser. That curiosity led me to HTML, CSS and JavaScript. Learning the basics was one thing; getting them to work in a project was another. I spent time tracing small bugs and figuring out why the result differed from what I expected. Those challenges made me more curious, not less.',
-    'During my Computer Science and Engineering studies, I kept learning and building projects. I became interested in the parts behind the interface too, including backend development, databases, APIs, authentication and application logic. Projects such as Bazarica and SocialBD gave me practical opportunities to bring different parts of an application together and work through problems as they came up.',
-    'I completed my BSc in Computer Science and Engineering in 2026 and continue to focus on Full Stack Development. I enjoy taking an idea, breaking it into smaller problems and patiently working towards a solution. I am still learning, but the curiosity that got me started at 16 is still part of how I approach development. If you would like to talk about my work or a potential opportunity, please get in touch through the Contact section.',
+    'I became curious about how websites worked when I was 16, so I started learning HTML, CSS and JavaScript. At first, fixing errors and turning what I had learned into working projects took patience, but each challenge made me want to understand more.',
+    'During my Computer Science and Engineering studies, I kept building projects and grew interested in backend development, databases, APIs, authentication and application logic. Working on projects such as Bazarica and SocialBD helped me see how those parts come together in a complete application.',
+    'After completing my BSc in Computer Science and Engineering in 2026, I continued focusing on Full Stack Development. I enjoy solving practical problems across frontend and backend, and I am always learning. If you would like to discuss my work or a potential opportunity, please get in touch through the Contact section.',
   ],
   enjoys: [
     'Building complete Full Stack applications',
